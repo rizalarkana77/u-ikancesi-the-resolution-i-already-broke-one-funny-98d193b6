@@ -9,9 +9,8 @@ Entry for the make.fun competition
 
 One line, confessing the resolution and exactly how it broke:
 
-> My New Year's resolution was to completely quit doomscrolling,
-> so on January 1 I stayed up reading 400 posts about how to quit
-> doomscrolling in bed until 3 a.m.
+> I resolved to quit doomscrolling, then spent Jan 1 reading 400
+> posts about quitting doomscrolling — in bed, at 3 a.m.
 
 The resolution does not just fail -- it fails by researching
 itself. Four hundred posts about quitting, read in the exact

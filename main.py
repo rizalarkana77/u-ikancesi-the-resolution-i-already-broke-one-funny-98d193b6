@@ -13,14 +13,14 @@ import sys
 LIMIT = 160
 
 # The beats of the confession, in the order they land.
-RESOLUTION = "My New Year's resolution was to completely quit doomscrolling,"
-HOW = "so on January 1 I stayed up reading 400 posts about how to quit doomscrolling"
-PUNCH = "in bed until 3 a.m."
+RESOLUTION = "I resolved to quit doomscrolling,"
+HOW = "then spent Jan 1 reading 400 posts about quitting doomscrolling"
+PUNCH = "in bed, at 3 a.m."
 
 
 def build_text() -> str:
     """Assemble the resolution, how it broke, and the punch."""
-    return f"{RESOLUTION} {HOW} {PUNCH}"
+    return f"{RESOLUTION} {HOW} \u2014 {PUNCH}"
 
 
 def validate(text: str) -> str:
